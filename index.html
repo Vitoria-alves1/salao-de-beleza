@@ -1,64 +1,155 @@
-<! DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
-<Cabeça>
+<head>
   <meta charset="UTF-8">
-  <metanome="viewport" conteúdo="largura=largura-de-dispositivo, escala-inicial=1.0">
-  <Título>Lumière Beauty Studio | Salão de Beleza</Título>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumière Beauty Studio | Salão de Beleza</title>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <Estilo> * { margem: 0; enchimento de enchimento (padding): 0; tamanho da caixa: caixa de borda; família tipográfica: 'Plus Jakarta Sans', sans-serif; } html { scroll-behavior: smooth; } corpo { cor: #3f3232; cor de fundo: #ffffff; altura da linha: 1,6; } h1, h2, h3, .logo { font-family: 'Cormorant Garamond', serif; } .container { largura-máxima: 1140px; margem: 0 auto; enchimento de achoamento: 0 20px; } .section { padding: 70px 0; } .bg-cream { background-color: #fdf8f6; } .hidden { display: none !important; } /* BARRA TOPO E MENU */ .top-bar { background: #2c1e1e; Cor: #f5e6e0; font-size: 0,82rem; acolchoamento: 8px 0; } .top-bar-content { display: flex; Justificar-contento: espaço-entre; flex-wrap: wrap; Intervalo: 10px; } .header { background: #fff; Box-shadow: 0 2px 15px RGB (44,30,30,0,06); posição: pegajosa; topo: 0; Z-índice: 100; } .nav-container { display: flex; Justificar-contento: espaço-entre; align-items: center; altura: 75px; } .logo { font-size: 1.9rem; peso de fonte: 700; Cor: #2c1e1e; texto-decoração: nenhuma; } .logo span { cor: #b76e79; Estilo de fonte: Itálico; } .menu { display: flex; gap: 24px; } .menu a { text-decoration: none; Cor: #5c4b4b; peso de fonte: 500; font-size: 0,95rem; } .menu a:hover { color: #b76e79; } /* BOTÕES */ .btn-primary { background: #b76e79; Cor: #fff; fronteira: nenhuma; acolchoamento: 12px 24px; raio de borda: 30px; peso de fonte: 600; cursor: ponteiro; texto-decoração: nenhuma; display: bloco inline; } .btn-primary:hover { background: #9e5661; } .btn-secondary { background: #f7e8ea; Cor: #9e5661; acolchoamento: 12px 24px; raio de borda: 30px; peso de fonte: 600; texto-decoração: nenhuma; display: bloco inline; } .badge { display: inline-block; Contexto: #f7e8ea; Cor: #9e5661; acolchoamento: 5px 15px; raio de borda: 20px; font-size: 0,82rem; peso de fonte: 600; margem-bottom: 14px; } /* HERO */ .hero { padding: 70px 0; Contexto: gradiente linear (135°, #fdf8f6 0%, #ffffff 100%); } .hero-container { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; } .hero-text h1 { font-size: 3rem; Cor: #2c1e1e; altura da linha: 1,12; margem-bottom: 18px; } .hero-text p { font-size: 1.05rem; Cor: #6b5858; margem-bottom: 26px; } .herói botões { display: flex; gap: 14px; flex-wrap: wrap; margem-bottom: 28px; } .hero-stats { display: flex; gap: 28px; borda-topo: 1px sólido #f0e2e2; Padding-top: 18px; } .hero-stats fortes { display: block; font-size: 1,2rem; Cor: #b76e79; } .hero-stats abrangem { font-size: 0.85rem; Cor: #6b5858; } .hero-image img { width: 100%; Raio de fronteira: 24px; Box-shadow: 0 20px 40px RGB (183,110,121,0,15); } /* SERVIÇOS E COMBO */ .section-title { text-align: center; margem-bottom: 40px; } .section-title h2 { font-size: 2.4rem; Cor: #2c1e1e; margem-bottom: 8px; } .filter-buttons { display: flex; Justify-content: center; Intervalo: 10px; flex-wrap: wrap; margem-bottom: 30px; } .filter-btn { background: #fff; borda: 1px sólido #e5d4d4; acolchoamento: 8px 18px; Raio de fronteira: 25px; peso de fonte: 600; cor: #5c4b4b; cursor: ponteiro; } .filter-btn.active { background: #b76e79; Cor: #fff; cor da borda: #b76e79; } .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; } .service-card { background: #fff; acolchoamento: 24px; raio de fronteira: 16px; borda: 1px sólido #f0e2e2; display: flex; flex-direction: coluna; Justificar-contento: espaço-entre; } .service-card.selected { borda: 2px sólido #b76e79;  Contexto: #fffafa; } .service-tag { font-size: 0.8rem; peso de fonte: 600; Cor: #b76e79; } .service-info h3 { font-size: 1.4rem; cor: #2c1e1e; margem: 6px 0 8px; } .service-info p { font-size: 0.92rem; cor: #6b5858; margem-bottom: 18px; } .service-action { display: flex; Justificar-contento: espaço-entre; align-items: center; borda-topo: 1px sólido #f5ecec; acolchoamento: 14px; } .price { font-weight: 700; Cor: #2c1e1e; } .btn-select-service { background: #f7e8ea; Cor: #9e5661; fronteira: nenhuma; acolchoamento: 8px 16px; raio de borda: 20px; peso de fonte: 600; cursor: ponteiro; } .service-card.selected .btn-select-service { background: #b76e79;  Cor: #fff; } .combo-bar { margin-top: 30px; Contexto: #2c1e1e; Cor: #fff; acolchoamento: 22px 28px; raio de fronteira: 16px; display: flex; Justificar-contento: espaço-entre; align-items: center; flex-wrap: wrap; Intervalo: 16px; } .combo-total { display: flex; align-items: center; Diferença: 15px; flex-wrap: wrap; } .discount-tag { background: #22c55e; Cor: #fff; acolchoamento: 4px 10px; raio de borda: 12px; font-size: 0,78rem; peso de fonte: 700; } .total-price { font-size: 1,4rem; peso de fonte: 700; Cor: #f7e8ea; } /* EQUIPE E GALERIA */ .team-grid, .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; } .team-card { text-align: center; Contexto: #fdf8f6; acolchoamento: 25px; Raio de fronteira: 18px; } .team-card img { width: 120px; altura: 120px; Objeto-Ajuste: Cobertura; Raio de fronteira: 50%; margem-bottom: 14px; borda: 3px sólido #b76e79; } .team-card h3 { font-size: 1.5rem; Cor: #2c1e1e; } .team-card span { display: block; Cor: #b76e79; peso de fonte: 600; font-size: 0,88rem; margem-bottom: 10px; } .team-card p { font-size: 0.9rem; Cor: #6b5858; margem-bottom: 16px; } .btn-outline { background: transparent; borda: 1px sólido #b76e79; Cor: #b76e79; acolchoamento: 8px 18px; Raio de fronteira: 25px; peso de fonte: 600; cursor: ponteiro; } .gallery-item { position: relative; raio de fronteira: 16px; Overflow: Oculto; altura: 300px; } .gallery-item img { width: 100%; altura: 100%; Objeto-Ajuste: Cobertura; } .gallery-caption { posição: absoluta; Base: 0; esquerda: 0; largura: 100%; Contexto: Gradiente Linear (Transparente, RGBA (44,30,30,0,85)); Cor: #fff; acolchoamento: 18px; peso de fonte: 600; } /* RODAPÉ E MODAL */ .footer { background: #2c1e1e; Cor: #e5d4d4; padding-top: 50px; } .footer-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 35px; Base de acolchoamento: 35px; } .footer h3 { font-size: 1.8rem; Cor: #fff; margem-bottom: 10px; } .rodapé h3 span { cor: #d896a0; Estilo de fonte: Itálico; } .rodapé h4 { cor: #fff; font-size: 1,3rem; margem-bottom: 10px; } .footer-bottom { text-align: center; acolchoamento: 18px; borda-topo: 1px sólido #422e2e; font-size: 0,85rem; } .whatsapp-float { posição: fixa; Base: 22px; direita: 22px; Contexto: #b76e79; Cor: #fff; fronteira: nenhuma; acolchoamento: 14px 22px; raio de borda: 50px; peso de fonte: 600; box-shadow: 0 8px 25px RGB (183.110.121,0,45); cursor: ponteiro; Z-Index: 90; } .modal-overlay { position: fixed; topo: 0; esquerda: 0; largura: 100%; altura: 100%; Contexto: RGBA (44,30,30,0,75); display: flex; Justify-content: center; align-items: center; enchimento de acolchoamento: 20px; Z-índice: 1000; } .modal-box { background: #fff; acolchoamento: 30px; raio de borda: 20px; largura máxima: 460px; largura: 100%; posição: relativa; } .modal-close { posição: absoluta; Máximo: 15px; direita: 15px; Contexto: #fdf8f6; fronteira: nenhuma; largura: 32px; altura: 32px; Raio de fronteira: 50%; cursor: ponteiro; font-weight: negrito; } .form-group { margin-top: 14px; } .etiqueta-grupo-formulário  { display: bloco; font-size: 0,88rem; peso de fonte: 600; margem-bottom: 5px; cor: #2c1e1e; } entrada .form-group, .form-group select { width: 100%; enchimento de acolchoamento: 11px; borda: 1px sólido #e5d4d4; raio de borda: 10px; } .btn-whatsapp-submit { width: 100%; margem-top: 20px; Contexto: #25d366; Cor: #fff; fronteira: nenhuma; enchimento de madeira: 14px; raio de borda: 30px; font-size: 0,98rem; peso de fonte: 700; cursor: ponteiro; } @media (largura máxima: 768px) { .menu { display: none; } .hero-container { grid-template-columns: 1fr; } .hero-text h1 { font-size: 2.2rem; }
- } </Estilo>
-</Cabeça>
-<Corpo>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
+    html { scroll-behavior: smooth; }
+    body { color: #3f3232; background-color: #ffffff; line-height: 1.6; }
+    h1, h2, h3, .logo { font-family: 'Cormorant Garamond', serif; }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+    .section { padding: 70px 0; }
+    .bg-cream { background-color: #fdf8f6; }
+    .hidden { display: none !important; }
 
-  <class="top-bar">
+    /* BARRA TOPO E MENU */
+    .top-bar { background: #2c1e1e; color: #f5e6e0; font-size: 0.82rem; padding: 8px 0; }
+    .top-bar-content { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+    .header { background: #fff; box-shadow: 0 2px 15px rgba(44,30,30,0.06); position: sticky; top: 0; z-index: 100; }
+    .nav-container { display: flex; justify-content: space-between; align-items: center; height: 75px; }
+    .logo { font-size: 1.9rem; font-weight: 700; color: #2c1e1e; text-decoration: none; }
+    .logo span { color: #b76e79; font-style: italic; }
+    .menu { display: flex; gap: 24px; }
+    .menu a { text-decoration: none; color: #5c4b4b; font-weight: 500; font-size: 0.95rem; }
+    .menu a:hover { color: #b76e79; }
+
+    /* BOTÕES */
+    .btn-primary { background: #b76e79; color: #fff; border: none; padding: 12px 24px; border-radius: 30px; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block; }
+    .btn-primary:hover { background: #9e5661; }
+    .btn-secondary { background: #f7e8ea; color: #9e5661; padding: 12px 24px; border-radius: 30px; font-weight: 600; text-decoration: none; display: inline-block; }
+    .badge { display: inline-block; background: #f7e8ea; color: #9e5661; padding: 5px 15px; border-radius: 20px; font-size: 0.82rem; font-weight: 600; margin-bottom: 14px; }
+
+    /* HERO */
+    .hero { padding: 70px 0; background: linear-gradient(135deg, #fdf8f6 0%, #ffffff 100%); }
+    .hero-container { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; }
+    .hero-text h1 { font-size: 3rem; color: #2c1e1e; line-height: 1.12; margin-bottom: 18px; }
+    .hero-text p { font-size: 1.05rem; color: #6b5858; margin-bottom: 26px; }
+    .hero-buttons { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 28px; }
+    .hero-stats { display: flex; gap: 28px; border-top: 1px solid #f0e2e2; padding-top: 18px; }
+    .hero-stats strong { display: block; font-size: 1.2rem; color: #b76e79; }
+    .hero-stats span { font-size: 0.85rem; color: #6b5858; }
+    .hero-image img { width: 100%; border-radius: 24px; box-shadow: 0 20px 40px rgba(183,110,121,0.15); }
+
+    /* SERVIÇOS E COMBO */
+    .section-title { text-align: center; margin-bottom: 40px; }
+    .section-title h2 { font-size: 2.4rem; color: #2c1e1e; margin-bottom: 8px; }
+    .filter-buttons { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 30px; }
+    .filter-btn { background: #fff; border: 1px solid #e5d4d4; padding: 8px 18px; border-radius: 25px; font-weight: 600; color: #5c4b4b; cursor: pointer; }
+    .filter-btn.active { background: #b76e79; color: #fff; border-color: #b76e79; }
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .service-card { background: #fff; padding: 24px; border-radius: 16px; border: 1px solid #f0e2e2; display: flex; flex-direction: column; justify-content: space-between; }
+    .service-card.selected { border: 2px solid #b76e79; background: #fffafa; }
+    .service-tag { font-size: 0.8rem; font-weight: 600; color: #b76e79; }
+    .service-info h3 { font-size: 1.4rem; color: #2c1e1e; margin: 6px 0 8px; }
+    .service-info p { font-size: 0.92rem; color: #6b5858; margin-bottom: 18px; }
+    .service-action { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #f5ecec; padding-top: 14px; }
+    .price { font-weight: 700; color: #2c1e1e; }
+    .btn-select-service { background: #f7e8ea; color: #9e5661; border: none; padding: 8px 16px; border-radius: 20px; font-weight: 600; cursor: pointer; }
+    .service-card.selected .btn-select-service { background: #b76e79; color: #fff; }
+    .combo-bar { margin-top: 30px; background: #2c1e1e; color: #fff; padding: 22px 28px; border-radius: 16px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .combo-total { display: flex; align-items: center; gap: 15px; flex-wrap: wrap; }
+    .discount-tag { background: #22c55e; color: #fff; padding: 4px 10px; border-radius: 12px; font-size: 0.78rem; font-weight: 700; }
+    .total-price { font-size: 1.4rem; font-weight: 700; color: #f7e8ea; }
+
+    /* EQUIPE E GALERIA */
+    .team-grid, .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+    .team-card { text-align: center; background: #fdf8f6; padding: 25px; border-radius: 18px; }
+    .team-card img { width: 120px; height: 120px; object-fit: cover; border-radius: 50%; margin-bottom: 14px; border: 3px solid #b76e79; }
+    .team-card h3 { font-size: 1.5rem; color: #2c1e1e; }
+    .team-card span { display: block; color: #b76e79; font-weight: 600; font-size: 0.88rem; margin-bottom: 10px; }
+    .team-card p { font-size: 0.9rem; color: #6b5858; margin-bottom: 16px; }
+    .btn-outline { background: transparent; border: 1px solid #b76e79; color: #b76e79; padding: 8px 18px; border-radius: 25px; font-weight: 600; cursor: pointer; }
+    .gallery-item { position: relative; border-radius: 16px; overflow: hidden; height: 300px; }
+    .gallery-item img { width: 100%; height: 100%; object-fit: cover; }
+    .gallery-caption { position: absolute; bottom: 0; left: 0; width: 100%; background: linear-gradient(transparent, rgba(44,30,30,0.85)); color: #fff; padding: 18px; font-weight: 600; }
+
+    /* RODAPÉ E MODAL */
+    .footer { background: #2c1e1e; color: #e5d4d4; padding-top: 50px; }
+    .footer-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 35px; padding-bottom: 35px; }
+    .footer h3 { font-size: 1.8rem; color: #fff; margin-bottom: 10px; }
+    .footer h3 span { color: #d896a0; font-style: italic; }
+    .footer h4 { color: #fff; font-size: 1.3rem; margin-bottom: 10px; }
+    .footer-bottom { text-align: center; padding: 18px; border-top: 1px solid #422e2e; font-size: 0.85rem; }
+    .whatsapp-float { position: fixed; bottom: 22px; right: 22px; background: #b76e79; color: #fff; border: none; padding: 14px 22px; border-radius: 50px; font-weight: 600; box-shadow: 0 8px 25px rgba(183,110,121,0.45); cursor: pointer; z-index: 90; }
+    .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(44,30,30,0.75); display: flex; justify-content: center; align-items: center; padding: 20px; z-index: 1000; }
+    .modal-box { background: #fff; padding: 30px; border-radius: 20px; max-width: 460px; width: 100%; position: relative; }
+    .modal-close { position: absolute; top: 15px; right: 15px; background: #fdf8f6; border: none; width: 32px; height: 32px; border-radius: 50%; cursor: pointer; font-weight: bold; }
+    .form-group { margin-top: 14px; }
+    .form-group label { display: block; font-size: 0.88rem; font-weight: 600; margin-bottom: 5px; color: #2c1e1e; }
+    .form-group input, .form-group select { width: 100%; padding: 11px; border: 1px solid #e5d4d4; border-radius: 10px; }
+    .btn-whatsapp-submit { width: 100%; margin-top: 20px; background: #25d366; color: #fff; border: none; padding: 14px; border-radius: 30px; font-size: 0.98rem; font-weight: 700; cursor: pointer; }
+
+    @media (max-width: 768px) {
+      .menu { display: none; }
+      .hero-container { grid-template-columns: 1fr; }
+      .hero-text h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
     <div class="container top-bar-content">
-      <Span>✨ Combo Beleza: Agende 2 ou mais serviços e ganhe 10% OFF</Span>
-      <Span>🕒 Terça a Sábado: 09h às 20h</Span>
+      <span>✨ Combo Beleza: Agende 2 ou mais serviços e ganhe 10% OFF</span>
+      <span>🕒 Terça a Sábado: 09h às 20h</span>
     </div>
   </div>
 
   <header class="header">
     <div class="container nav-container">
-      <a href="#" class="logo">Luz<Span>Estúdio</Span></a>
-      <classe de navegação="menu">
+      <a href="#" class="logo">Lumière<span>Studio</span></a>
+      <nav class="menu">
         <a href="#inicio">Início</a>
         <a href="#servicos">Serviços & Preços</a>
         <a href="#equipe">Especialistas</a>
         <a href="#galeria">Resultados</a>
         <a href="#contato">Localização</a>
-      </nenhum>
-      <button class="btn-primary open-booking-btn">Reservar Horário</botão>
+      </nav>
+      <button class="btn-primary open-booking-btn">Reservar Horário</button>
     </div>
-  </cabeçalho>
+  </header>
 
-  <ID da seção="inicio" class="herói">
+  <section id="inicio" class="hero">
     <div class="container hero-container">
-      <classe div="hero-text">
-        <classe span="distintivo">Beleza, Autocuidado & Bem-Estar</Span>
+      <div class="hero-text">
+        <span class="badge">Beleza, Autocuidado & Bem-Estar</span>
         <h1>Realce sua beleza natural em um ambiente feito para você relaxar.</h1>
         <p>Especialistas em colorimetria, cortes modernos, tratamentos capilares, unhas e estética facial com produtos de alta performance.</p>
-        <classe div="botões-herói">
-          <button class="btn-primary open-booking-btn">Agendar Meu Horário</botão>
-          <a href="#servicos" classe="btn-secondary">Ver Tabela de Serviços</a>
+        <div class="hero-buttons">
+          <button class="btn-primary open-booking-btn">Agendar Meu Horário</button>
+          <a href="#servicos" class="btn-secondary">Ver Tabela de Serviços</a>
         </div>
-        <classe div="hero-stats">
-          <div><forte>4,9 ★</forte><Span>Avaliação Google</Span></div>
-          <div><forte>+2.500</forte><Span>Clientes atendidas</Span></div>
-          <div><forte>100%</forte><Span>Produtos premium</Span></div>
+        <div class="hero-stats">
+          <div><strong>4.9 ★</strong><span>Avaliação Google</span></div>
+          <div><strong>+2.500</strong><span>Clientes atendidas</span></div>
+          <div><strong>100%</strong><span>Produtos premium</span></div>
         </div>
       </div>
-      <classe div="hero-image">
+      <div class="hero-image">
         <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80" alt="Salão de beleza">
       </div>
     </div>
-  </Seção>
+  </section>
 
-  <ID de seção="servicos" class="section bg-cream">
-    <class="container">
-      <class="section-title">
-        <classe span="distintivo">Menu de Serviços</Span>
+  <section id="servicos" class="section bg-cream">
+    <div class="container">
+      <div class="section-title">
+        <span class="badge">Menu de Serviços</span>
         <h2>Escolha seus procedimentos</h2>
-        <p>Selecione 2 ou mais serviços para montar seu combo com <forte>10% de desconto</forte></p>
+        <p>Selecione 2 ou mais serviços para montar seu combo com <strong>10% de desconto</strong></p>
       </div>
 
       <div class="filter-buttons">

@@ -1,1 +1,333 @@
-teste
+<! DOCTYPE html>
+<html lang="pt-BR">
+<Cabeça>
+  <meta charset="UTF-8">
+  <metanome="viewport" conteúdo="largura=largura-de-dispositivo, escala-inicial=1.0">
+  <Título>Lumière Beauty Studio | Salão de Beleza & Estética</Título>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</Cabeça>
+<Corpo>
+
+  <!-- BARRA SUPERIOR -->
+  <class="top-bar">
+    <div class="container top-bar-content">
+      <Span>✨ Combo Beleza: Agende 2 ou mais serviços e ganhe 10% OFF</Span>
+      <Span>🕒 Terça a Sábado: 09h às 20h</Span>
+    </div>
+  </div>
+
+  <!-- CABEÇALHO -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">Luz<Span>Estúdio</Span></a>
+
+      <nav class="menu" id="nav-menu">
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços & Preços</a>
+        <a href="#equipe">Especialistas</a>
+        <a href="#galeria">Resultados</a>
+        <a href="#contato">Localização</a>
+      </nenhum>
+
+      <div class="header-actions">
+        <button class="btn-primary open-booking-btn">Reservar Horário</botão>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu">☰</botão>
+      </div>
+    </div>
+  </cabeçalho>
+
+  <!-- SEÇÃO PRINCIPAL (HERO) -->
+  <ID da seção="inicio" class="herói">
+    <div class="container hero-container">
+      <classe div="hero-text">
+        <classe span="distintivo">Beleza, Autocuidado & Bem-Estar</Span>
+        <h1>Realce sua beleza natural em um ambiente feito para você relaxar.</h1>
+        <p>Especialistas em colorimetria, cortes modernos, tratamentos capilares, unhas e estética facial com produtos de alta performance.</p>
+        <classe div="botões-herói">
+          <Button class="BTN-Primary BTN-LG Open-Booking-BTN">Agendar Meu Horário</botão>
+          <A href="#servicos" classe="BTN-Secondary BTN-LG">Ver Tabela de Serviços</a>
+        </div>
+        <classe div="hero-stats">
+          <div>
+            <forte>4,9 ★</forte>
+            <Span>Avaliação Google</Span>
+          </div>
+          <div>
+            <forte>+2.500</forte>
+            <Span>Clientes atendidas</Span>
+          </div>
+          <div>
+            <forte>100%</forte>
+            <Span>Produtos veganos e premium</Span>
+          </div>
+        </div>
+      </div>
+
+      <classe div="hero-image">
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80" alt="Interior elegante do salão de beleza">
+      </div>
+    </div>
+  </Seção>
+
+  <!-- SERVIÇOS E MONTADOR DE COMBO -->
+  <ID de seção="servicos" class="section bg-cream">
+    <class="container">
+      <class="section-title">
+        <classe span="distintivo">Menu de Serviços</Span>
+        <h2>Escolha seus procedimentos</h2>
+        <p>Filtre por categoria ou selecione mais de um serviço para montar seu combo com <forte>10% de desconto</forte></p>
+      </div>
+
+      <!-- Filtros de Categoria -->
+      <classe div="botões-de-filtro">
+        <button class="filter-btn active" data-category="todos">Todos</botão>
+        <button class="filter-btn" data-category="cabelo">Cabelos</botão>
+        <button class="filter-btn" data-category="unhas">Unhas</botão>
+        <classe button="filter-btn" data-category="estetica">Sobrancelhas & Pele</botão>
+      </div>
+
+      <!-- Lista de Serviços -->
+      <div class="services-grid" id="services-list">
+        <div class="service-card" data-category="cabelo" data-name="Corte Feminino + Finalização" data-price="110">
+          <div class="service-info">
+            <span class="service-tag">Cabelos • ⏱ 1h</Span>
+            <h3>Corte Feminino + Finalização</h3>
+            <p>Visagismo personalizado, lavagem relaxante e escova modelada.</p>
+          </div>
+          <class="service-action">
+            <classe span="price">R$ 110</Span>
+            <classe button="btn-select-service">+ Adicionar</botão>
+          </div>
+        </div>
+
+        <div class="service-card" data-category="cabelo" data-name="Morena Iluminada / Mechas" data-price="380">
+          <div class="service-info">
+            <span class="service-tag">Cabelos • ⏱ 3h30</Span>
+            <h3>Morena iluminada / Destaques</h3>
+            <p>Técnica sem marcação com proteção dos fios, tonalização e tratamento pós-química.</p>
+          </div>
+          <class="service-action">
+            <classe span="price">a partir de R$ 380</Span>
+            <classe button="btn-select-service">+ Adicionar</botão>
+          </div>
+        </div>
+
+        <div class="service-card" data-category="cabelo" data-name="Cronograma Capilar & Nutrição" data-price="140">
+          <div class="service-info">
+            <span class="service-tag">Cabelos • ⏱ 1h15</Span>
+            <h3>Cronograma Capilar & Nutrição</h3>
+            <p>Reconstrução profunda para brilho espelhado, maciez e controle de frizz.</p>
+          </div>
+          <class="service-action">
+            <classe span="price">R$ 140</Span>
+            <classe button="btn-select-service">+ Adicionar</botão>
+          </div>
+        </div>
+
+        <div class="service-card" data-category="unhas" data-name="Manicure + Pedicure Tradicional" data-price="75">
+          <div class="service-info">
+            <span class="service-tag">Unhas • ⏱ 1h30</Span>
+            <h3>Manicure + Pedicure Tradicional</h3>
+            <p>Cutilagem cuidadosa, hidratação e esmaltação com materiais 100% esterilizados em autoclave.</p>
+          </div>
+          <class="service-action">
+            <classe span="price">R$ 75</Span>
+            <classe button="btn-select-service">+ Adicionar</botão>
+          </div>
+        </div>
+
+        <div class="service-card" data-category="unhas" data-name="Alongamento em Gel / Fibra" data-price="160">
+          <div class="service-info">
+            <span class="service-tag">Unhas • ⏱ 2h</Span>
+            <h3>Alongamento em Gel / Fibra</h3>
+            <p>Acabamento natural, fino e resistente com esmaltação em gel inclusa.</p>
+          </div>
+          <class="service-action">
+            <classe span="price">R$ 160</Span>
+            <classe button="btn-select-service">+ Adicionar</botão>
+          </div>
+        </div>
+
+        <div class="service-card" data-category="estetica" data-name="Design de Sobrancelhas + Henna" data-price="65">
+          <div class="service-info">
+            <span class="service-tag">Estética • ⏱ 45min</Span>
+            <h3>Design de Sobrancelhas + Henna</h3>
+            <p>Mapeamento facial para alinhar o olhar com naturalidade e simetria.</p>
+          </div>
+          <class="service-action">
+            <classe span="price">R$ 65</Span>
+            <classe button="btn-select-service">+ Adicionar</botão>
+          </div>
+        </div>
+      </div>
+
+      <!-- Barra de Resumo do Combo (Aparece quando adiciona 1 ou mais serviços) -->
+      <id div="combo-bar" class="combo-bar hidden">
+        <div class="combo-details">
+          <strong id="combo-count">0 serviços selecionados</strong>
+          <p id="combo-summary-text"></p>
+        </div>
+        <div class="combo-total">
+          <span id="combo-discount-badge" class="discount-tag hidden">10% OFF Combo Aplicado!</span>
+          <div class="total-price" id="combo-total-price">R$ 0</div>
+          <button class="btn-primary open-booking-btn">Agendar Selecionados →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPE DE ESPECIALISTAS -->
+  <section id="equipe" class="section">
+    <div class="container">
+      <div class="section-title">
+        <span class="badge">Nosso Time</span>
+        <h2>Conheça nossas especialistas</h2>
+        <p>Você pode escolher sua profissional favorita na hora de agendar</p>
+      </div>
+
+      <classe div="team-grid">
+        <class="team-card">
+          <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=500&q=80" alt="Camila Alencar">
+          <h3>Camila Alencar</h3>
+          <Span>Cabeleireira & Colorista</Span>
+          <p>Especialista em loiros saudáveis, mechas iluminadas e cortes em camadas.</p>
+          <button class="btn-outline book-pro-btn" data-pro="Camila Alencar">Agendar com Camila</botão>
+        </div>
+
+        <class="team-card">
+          <img src="https://images.unsplash.com/photo-1595959183082-7b570b7e08e2?auto=format&fit=crop&w=500&q=80" alt="Juliana Martins">
+          <h3>Juliana Martins</h3>
+          <Span>Nail Designer</Span>
+          <p>Referência em alongamento natural, blindagem e spa dos pés.</p>
+          <button class="btn-outline book-pro-btn" data-pro="Juliana Martins">Agendar com Juliana</botão>
+        </div>
+
+        <class="team-card">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80" alt="Beatriz Costa">
+          <h3>Beatriz Costa</h3>
+          <Span>Esteticista & Lash/Brow</Span>
+          <p>Especialista em design estratégico de sobrancelhas, brow lamination e limpeza de pele.</p>
+          <button class="btn-outline book-pro-btn" data-pro="Beatriz Costa">Agendar com Beatriz</botão>
+        </div>
+      </div>
+    </div>
+  </Seção>
+
+  <!-- GALERIA DE RESULTADOS -->
+  <ID da seção="Galeria" class="seção BG-Cream">
+    <class="container">
+      <class="section-title">
+        <classe span="distintivo">Portfólio Real</Span>
+        <h2>Transformações recentes</h2>
+        <p>Resultados feitos com carinho e técnica em nosso studio</p>
+      </div>
+
+      <classe div="grade-galeria">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80" alt="Cabelo iluminado">
+          <div class="gallery-caption">Morena Iluminada + Nutrição</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=600&q=80" alt="Unhas decoradas">
+          <div class="gallery-caption">Alongamento Natural + Esmaltação</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=600&q=80" alt="Corte e escote">
+          <div class="gallery-caption">Corte em Camadas & Finalização</div>
+        </div>
+      </div>
+    </div>
+  </Seção>
+
+  <!-- RODAPÉ E LOCALIZAÇÃO -->
+  <footer="contato" class="footer">
+    <div class="container footer-container">
+      <class="footer-col">
+        <h3>Luz<Span>Estúdio</Span></h3>
+        <p>Um espaço acolhedor pensado para renovar sua autoestima e cuidar de você de dentro para fora.</p>
+        <p>📸 Instagram: <forte>@lumierebeautystudio</forte></p>
+      </div>
+
+      <class="footer-col">
+        <h4>Onde Estamos</h4>
+        <p>📍 Rua Oscar Freire, 850 - Jardins<BR>São Paulo/SP</p>
+        <p>🚗 Estacionamento conveniado no local</p>
+        <p>🕒 Terça a Sábado: 09h às 20h</p>
+      </div>
+
+      <class="footer-col">
+        <h4>Atendimento</h4>
+        <p>📱 WhatsApp: (11) 98888-7777</p>
+        <button class="btn-primary open-booking-btn" style="margin-top: 10px;">Agenda Online Agora</botão>
+      </div>
+    </div>
+    <classe div="footer-bottom">
+      <p>© 2026 Lumière Beauty Studio. Todos os direitos reservados.</p>
+    </div>
+  </rodapé>
+
+  <!-- BOTÃO FLUTUANTE -->
+  <button class="whatsapp-float open-booking-btn">
+    ✨ Agendar Horário
+  </botão>
+
+  <!-- MODAL DE AGENDAMENTO PERSONALIZADO -->
+  <div id="booking-modal" class="modal-overlay hidden">
+    <div class="modal-box">
+      <button id="close-modal" class="modal-close">✕</botão>
+      <classe span="distintivo">Reserva Rápida</Span>
+      <h3>Agendar no Lumière Studio</h3>
+      <p>Confirme suas preferências para enviarmos direto para a recepção no WhatsApp:</p>
+
+      <form id="booking-form">
+        <classe div="form-group">
+          <label for="customer-name">Seu Nome *</Rótulo>
+          <tipo de entrada="text" id="nome-cliente" marcador de lugar="Digite seu nome" necessário>
+        </div>
+
+        <classe div="form-group">
+          <etiqueta para="client-services">Serviço(s) Desejado(s)</Rótulo>
+          <tipo de entrada="text" id=valor "client-services"="Corte Feminino + Finalização" necessário>
+        </div>
+
+        <classe div="form-group">
+          <etiqueta for="client-pro">Profissional de Preferência</Rótulo>
+          <select id="client-pro">
+            <option value="Sem preferência (primeira disponível)">Sem preferência (primeira disponível)</opção>
+            <valor da opção="Camila Alencar (Cabelos)">Camila Alencar (cabelo)</opção>
+            <valor da opção="Juliana Martins (Unhas)">Juliana Martins (Unhas)</opção>
+            <option value="Beatriz Costa (Estética/Sobrancelhas)">Beatriz Costa (Estética/Sobrancelhas)</opção>
+          </selecionar>
+        </div>
+
+        <class="form-row">
+          <classe div="form-group">
+            <etiqueta para="cliente-dia">Melhor Dia</Rótulo>
+            <select id="client-day">
+              <valor da opção="Terça-feira">Terça-feira</opção>
+              <valor da opção="Quarta-feira">Quarta-feira</opção>
+              <valor da opção="Quinta-feira">Quinta-feira</opção>
+              <valor da opção="Sexta-feira">Sexta-feira</opção>
+              <valor da opção="Sábado">Sábado</opção>
+            </selecionar>
+          </div>
+
+          <classe div="form-group">
+            <etiqueta para="cliente-tempo">Rodada</Rótulo>
+            <select id="client-time">
+              <option value="Manhã (09h às 12h)">Manhã (09h às 12h)</opção>
+              <valor da opção="Tarde (13h às 17h)">Tarde (13h às 17h)</opção>
+              <option value="Final da tarde (17h às 20h)">Final da tarde (17h às 20h)</opção>
+            </selecionar>
+          </div>
+        </div>
+
+        <tipo de botão="submit" class="btn-whatsapp-submit">Enviar Agendamento pelo WhatsApp →</botão>
+      </Forma>
+    </div>
+  </div>
+
+  <script src="script.js"></Script>
+</Corpo>
+</HTML>
